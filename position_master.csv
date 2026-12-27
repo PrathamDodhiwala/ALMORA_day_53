@@ -1,0 +1,62 @@
+position_id,side,category,counterparty,currency,fx_inr,balance_inr_m,balance_native_m,annual_coupon,contract_months,behaviour_months,reset_months,beta,stable,annual_cpr,pd,lgd,hqla_haircut,stable_funding_weight,lcr_runoff,source_loan_id,contract_date,repricing_date,behaviour_date,source
+P001,A,Cash and central bank,Synthetic Cash and central bank cohort 1,INR,1,140,140,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-23,2026-12-23,2026-12-23,synthetic cohort
+P002,A,Cash and central bank,Synthetic Cash and central bank cohort 2,INR,1,175,175,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-23,2026-12-23,2026-12-23,synthetic cohort
+P003,A,Cash and central bank,Synthetic Cash and central bank cohort 3,INR,1,175,175,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-23,2026-12-23,2026-12-23,synthetic cohort
+P004,A,Cash and central bank,Synthetic Cash and central bank cohort 4,INR,1,210,210,0,0,0,0,0,0,0,0,0,0,0,0,,2026-12-23,2026-12-23,2026-12-23,synthetic cohort
+P005,A,Government securities,Synthetic Government securities cohort 1,INR,1,400,400,0.063,6,6,6,0,0,0,0,0,0.03,0.05,0,,2027-06-23,2027-06-23,2027-06-23,synthetic cohort
+P006,A,Government securities,Synthetic Government securities cohort 2,INR,1,500,500,0.065,24,24,24,0,0,0,0,0,0.03,0.05,0,,2028-12-23,2028-12-23,2028-12-23,synthetic cohort
+P007,A,Government securities,Synthetic Government securities cohort 3,INR,1,500,500,0.067,60,60,60,0,0,0,0,0,0.03,0.05,0,,2031-12-23,2031-12-23,2031-12-23,synthetic cohort
+P008,A,Government securities,Synthetic Government securities cohort 4,INR,1,600,600,0.069,96,96,96,0,0,0,0,0,0.03,0.05,0,,2034-12-23,2034-12-23,2034-12-23,synthetic cohort
+P009,A,Corporate bonds,Synthetic Corporate bonds cohort 1,INR,1,120,120,0.081,12,12,12,0,0,0,0,0,1,0.85,0,,2027-12-23,2027-12-23,2027-12-23,synthetic cohort
+P010,A,Corporate bonds,Synthetic Corporate bonds cohort 2,INR,1,150,150,0.083,36,36,36,0,0,0,0,0,1,0.85,0,,2029-12-23,2029-12-23,2029-12-23,synthetic cohort
+P011,A,Corporate bonds,Synthetic Corporate bonds cohort 3,INR,1,150,150,0.085,60,60,60,0,0,0,0,0,1,0.85,0,,2031-12-23,2031-12-23,2031-12-23,synthetic cohort
+P012,A,Corporate bonds,Synthetic Corporate bonds cohort 4,INR,1,180,180,0.087,84,84,84,0,0,0,0,0,1,0.85,0,,2033-12-23,2033-12-23,2033-12-23,synthetic cohort
+P013,A,Retail loans,Synthetic Retail loans cohort 1,INR,1,500,500,0.091,24,22,3,0.8,0,0.08,0.025,0.35,1,0.85,0,,2028-12-23,2027-03-23,2028-10-23,synthetic cohort
+P014,A,Retail loans,Synthetic Retail loans cohort 2,INR,1,625,625,0.093,36,33,3,0.8,0,0.08,0.025,0.35,1,0.85,0,,2029-12-23,2027-03-23,2029-09-23,synthetic cohort
+P015,A,Retail loans,Synthetic Retail loans cohort 3,INR,1,625,625,0.095,60,55,3,0.8,0,0.08,0.025,0.35,1,0.85,0,,2031-12-23,2027-03-23,2031-07-23,synthetic cohort
+P016,A,Retail loans,Synthetic Retail loans cohort 4,INR,1,750,750,0.097,84,77,3,0.8,0,0.08,0.025,0.35,1,0.85,0,,2033-12-23,2027-03-23,2033-05-23,synthetic cohort
+P017,A,Corporate loans,Synthetic Corporate loans cohort 1,USD,83.8207771313,440,5.24929516355,0.0866611851777,12,11,3,1,0,0.06,0.0265094591,0.469277190758,1,0.85,0,L0004,2027-12-23,2027-03-23,2027-11-23,synthetic cohort
+P018,A,Corporate loans,Synthetic Corporate loans cohort 2,INR,1,550,550,0.147287196874,24,23,3,1,0,0.06,0.470408186749,0.121836630868,1,0.85,0,L0009,2028-12-23,2027-03-23,2028-11-23,synthetic cohort
+P019,A,Corporate loans,Synthetic Corporate loans cohort 3,INR,1,550,550,0.0908197661517,48,45,3,1,0,0.06,0.212911520881,0.111133767896,1,0.85,0,L0018,2030-12-23,2027-03-23,2030-09-23,synthetic cohort
+P020,A,Corporate loans,Synthetic Corporate loans cohort 4,INR,1,660,660,0.139419191844,72,68,3,1,0,0.06,0.0225043276027,0.0367064615385,1,0.85,0,L0022,2032-12-23,2027-03-23,2032-08-23,synthetic cohort
+P021,A,SME loans,Synthetic SME loans cohort 1,INR,1,220,220,0.140676558131,12,11,6,0.85,0,0.06,0.085442019171,0.85,1,0.85,0,L0001,2027-12-23,2027-06-23,2027-11-23,synthetic cohort
+P022,A,SME loans,Synthetic SME loans cohort 2,INR,1,275,275,0.111929751533,24,23,6,0.85,0,0.06,0.0454906477047,0.390863142239,1,0.85,0,L0002,2028-12-23,2027-06-23,2028-11-23,synthetic cohort
+P023,A,SME loans,Synthetic SME loans cohort 3,INR,1,275,275,0.0733467877325,36,34,6,0.85,0,0.06,0.174362760213,0.0285911629653,1,0.85,0,L0003,2029-12-23,2027-06-23,2029-10-23,synthetic cohort
+P024,A,SME loans,Synthetic SME loans cohort 4,INR,1,330,330,0.106549149084,60,56,6,0.85,0,0.06,0.0689408946194,0.25506295823,1,0.85,0,L0005,2031-12-23,2027-06-23,2031-08-23,synthetic cohort
+P025,A,Interbank placements,Synthetic Interbank placements cohort 1,USD,83.8207771313,160,1.90883460493,0.063,1,1,1,1,0,0,0,0,1,0.1,0,,2027-01-23,2027-01-23,2027-01-23,synthetic cohort
+P026,A,Interbank placements,Synthetic Interbank placements cohort 2,INR,1,200,200,0.065,3,3,1,1,0,0,0,0,1,0.1,0,,2027-03-23,2027-01-23,2027-03-23,synthetic cohort
+P027,A,Interbank placements,Synthetic Interbank placements cohort 3,INR,1,200,200,0.067,6,6,1,1,0,0,0,0,1,0.5,0,,2027-06-23,2027-01-23,2027-06-23,synthetic cohort
+P028,A,Interbank placements,Synthetic Interbank placements cohort 4,INR,1,240,240,0.069,12,12,1,1,0,0,0,0,1,1,0,,2027-12-23,2027-01-23,2027-12-23,synthetic cohort
+P029,A,Derivative assets,Synthetic Derivative assets cohort 1,USD,83.8207771313,20,0.238604325616,0,1,1,1,0,0,0,0,0,1,1,0,,2027-01-23,2027-01-23,2027-01-23,synthetic cohort
+P030,A,Derivative assets,Synthetic Derivative assets cohort 2,INR,1,25,25,0,3,3,3,0,0,0,0,0,1,1,0,,2027-03-23,2027-03-23,2027-03-23,synthetic cohort
+P031,A,Derivative assets,Synthetic Derivative assets cohort 3,INR,1,25,25,0,6,6,6,0,0,0,0,0,1,1,0,,2027-06-23,2027-06-23,2027-06-23,synthetic cohort
+P032,A,Derivative assets,Synthetic Derivative assets cohort 4,INR,1,30,30,0,12,12,12,0,0,0,0,0,1,1,0,,2027-12-23,2027-12-23,2027-12-23,synthetic cohort
+P033,L,Current accounts,Synthetic Current accounts cohort 1,INR,1,300,300,0,0,1,0,0,0,0,0,0,1,0.9,0.1,,2026-12-23,2026-12-23,2027-01-23,synthetic cohort
+P034,L,Current accounts,Synthetic Current accounts cohort 2,INR,1,375,375,0,0,18,0,0,1,0,0,0,1,0.95,0.05,,2026-12-23,2026-12-23,2028-06-23,synthetic cohort
+P035,L,Current accounts,Synthetic Current accounts cohort 3,INR,1,375,375,0,0,30,0,0,1,0,0,0,1,0.95,0.05,,2026-12-23,2026-12-23,2029-06-23,synthetic cohort
+P036,L,Current accounts,Synthetic Current accounts cohort 4,INR,1,450,450,0,0,48,0,0,1,0,0,0,1,0.95,0.05,,2026-12-23,2026-12-23,2030-12-23,synthetic cohort
+P037,L,Savings accounts,Synthetic Savings accounts cohort 1,INR,1,420,420,0.032,0,1,1,0.35,0,0,0,0,1,0.9,0.1,,2026-12-23,2027-01-23,2027-01-23,synthetic cohort
+P038,L,Savings accounts,Synthetic Savings accounts cohort 2,INR,1,525,525,0.034,0,18,1,0.35,1,0,0,0,1,0.95,0.05,,2026-12-23,2027-01-23,2028-06-23,synthetic cohort
+P039,L,Savings accounts,Synthetic Savings accounts cohort 3,INR,1,525,525,0.036,0,30,1,0.35,1,0,0,0,1,0.95,0.05,,2026-12-23,2027-01-23,2029-06-23,synthetic cohort
+P040,L,Savings accounts,Synthetic Savings accounts cohort 4,INR,1,630,630,0.038,0,48,1,0.35,1,0,0,0,1,0.95,0.05,,2026-12-23,2027-01-23,2030-12-23,synthetic cohort
+P041,L,Fixed deposits,Synthetic Fixed deposits cohort 1,INR,1,600,600,0.064,3,3,3,0,0,0,0,0,1,0.9,0,,2027-03-23,2027-03-23,2027-03-23,synthetic cohort
+P042,L,Fixed deposits,Synthetic Fixed deposits cohort 2,INR,1,750,750,0.066,6,6,6,0,0,0,0,0,1,0.9,0,,2027-06-23,2027-06-23,2027-06-23,synthetic cohort
+P043,L,Fixed deposits,Synthetic Fixed deposits cohort 3,INR,1,750,750,0.068,12,12,12,0,0,0,0,0,1,1,0,,2027-12-23,2027-12-23,2027-12-23,synthetic cohort
+P044,L,Fixed deposits,Synthetic Fixed deposits cohort 4,INR,1,900,900,0.07,24,24,24,0,0,0,0,0,1,1,0,,2028-12-23,2028-12-23,2028-12-23,synthetic cohort
+P045,L,Wholesale funding,Synthetic Wholesale funding cohort 1,USD,83.8207771313,190,2.26674109335,0.071,1,1,1,1,0,0,0,0,1,0,1,,2027-01-23,2027-01-23,2027-01-23,synthetic cohort
+P046,L,Wholesale funding,Synthetic Wholesale funding cohort 2,INR,1,237.5,237.5,0.073,3,3,1,1,0,0,0,0,1,0,0,,2027-03-23,2027-01-23,2027-03-23,synthetic cohort
+P047,L,Wholesale funding,Synthetic Wholesale funding cohort 3,INR,1,237.5,237.5,0.075,6,6,1,1,0,0,0,0,1,0.5,0,,2027-06-23,2027-01-23,2027-06-23,synthetic cohort
+P048,L,Wholesale funding,Synthetic Wholesale funding cohort 4,INR,1,285,285,0.077,12,12,1,1,0,0,0,0,1,1,0,,2027-12-23,2027-01-23,2027-12-23,synthetic cohort
+P049,L,Interbank borrowings,Synthetic Interbank borrowings cohort 1,INR,1,120,120,0.065,1,1,1,1,0,0,0,0,1,0,1,,2027-01-23,2027-01-23,2027-01-23,synthetic cohort
+P050,L,Interbank borrowings,Synthetic Interbank borrowings cohort 2,INR,1,150,150,0.067,3,3,1,1,0,0,0,0,1,0,0,,2027-03-23,2027-01-23,2027-03-23,synthetic cohort
+P051,L,Interbank borrowings,Synthetic Interbank borrowings cohort 3,INR,1,150,150,0.069,6,6,1,1,0,0,0,0,1,0.5,0,,2027-06-23,2027-01-23,2027-06-23,synthetic cohort
+P052,L,Interbank borrowings,Synthetic Interbank borrowings cohort 4,INR,1,180,180,0.071,12,12,1,1,0,0,0,0,1,1,0,,2027-12-23,2027-01-23,2027-12-23,synthetic cohort
+P053,L,Bonds issued,Synthetic Bonds issued cohort 1,INR,1,170,170,0.075,12,12,12,0,0,0,0,0,1,1,0,,2027-12-23,2027-12-23,2027-12-23,synthetic cohort
+P054,L,Bonds issued,Synthetic Bonds issued cohort 2,INR,1,212.5,212.5,0.077,36,36,36,0,0,0,0,0,1,1,0,,2029-12-23,2029-12-23,2029-12-23,synthetic cohort
+P055,L,Bonds issued,Synthetic Bonds issued cohort 3,INR,1,212.5,212.5,0.079,60,60,60,0,0,0,0,0,1,1,0,,2031-12-23,2031-12-23,2031-12-23,synthetic cohort
+P056,L,Bonds issued,Synthetic Bonds issued cohort 4,INR,1,255,255,0.081,84,84,84,0,0,0,0,0,1,1,0,,2033-12-23,2033-12-23,2033-12-23,synthetic cohort
+P057,L,Derivative liabilities,Synthetic Derivative liabilities cohort 1,USD,83.8207771313,20,0.238604325616,0,1,1,1,0,0,0,0,0,1,0,1,,2027-01-23,2027-01-23,2027-01-23,synthetic cohort
+P058,L,Derivative liabilities,Synthetic Derivative liabilities cohort 2,INR,1,25,25,0,3,3,3,0,0,0,0,0,1,0,0,,2027-03-23,2027-03-23,2027-03-23,synthetic cohort
+P059,L,Derivative liabilities,Synthetic Derivative liabilities cohort 3,INR,1,25,25,0,6,6,6,0,0,0,0,0,1,0,0,,2027-06-23,2027-06-23,2027-06-23,synthetic cohort
+P060,L,Derivative liabilities,Synthetic Derivative liabilities cohort 4,INR,1,30,30,0,12,12,12,0,0,0,0,0,1,0,0,,2027-12-23,2027-12-23,2027-12-23,synthetic cohort
+P061,E,Shareholders equity,Synthetic Shareholders equity cohort 1,INR,1,900,900,0,0,0,120,0,0,0,0,0,1,1,0,,2026-12-23,2036-12-23,2026-12-23,synthetic cohort

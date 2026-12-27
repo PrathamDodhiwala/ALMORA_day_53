@@ -1,0 +1,16 @@
+category,side,balance_inr_m,annual_interest_inr_m,transfer_rate,contribution_inr_m,expected_credit_loss_inr_m
+Cash and central bank,A,700,0,0.068,-47.6,0
+Government securities,A,2000,132.6,0.068,-3.4,0
+Corporate bonds,A,600,50.58,0.068,9.78,0
+Retail loans,A,2500,235.75,0.068,65.75,21.875
+Corporate loans,A,2200,261.106417759,0.068,111.506417759,50.5549554559
+SME loans,A,1100,117.061110285,0.068,42.2611102846,28.0410753872
+Interbank placements,A,800,53.04,0.068,-1.36,0
+Derivative assets,A,100,0,0.068,-6.8,0
+Current accounts,L,1500,0,0.064,96,0
+Savings accounts,L,2100,74.13,0.064,60.27,0
+Fixed deposits,L,3000,201.9,0.064,-9.9,0
+Wholesale funding,L,950,70.585,0.064,-9.785,0
+Interbank borrowings,L,600,40.98,0.064,-2.58,0
+Bonds issued,L,850,66.555,0.064,-12.155,0
+Derivative liabilities,L,100,0,0.064,6.4,0

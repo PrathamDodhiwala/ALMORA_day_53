@@ -1,0 +1,19 @@
+scenario,short_shift,long_shift,deposit_runoff_add,wholesale_runoff_add,cpr_multiplier,deposit_beta_add,hqla_depletion,credit_spread_shift,fx_shift,credit_loss_rate
+Base,0,0,0,0,1,0,0,0,0,0
+Parallel up,0.02,0.02,0,0,1,0,0,0,0,0
+Parallel down,-0.02,-0.02,0,0,1,0,0,0,0,0
+Steepening,-0.01,0.015,0,0,1,0,0,0,0,0
+Flattening,0.015,-0.01,0,0,1,0,0,0,0,0
+Short-rate shock,0.025,0,0,0,1,0,0,0,0,0
+Long-rate shock,0,0.025,0,0,1,0,0,0,0,0
+Deposit runoff,0,0,0.2,0,1,0,0,0,0,0
+Wholesale disruption,0,0,0,0.65,1,0,0,0,0,0
+Accelerated prepayments,-0.005,-0.005,0,0,3,0,0,0,0,0
+Deposit repricing pressure,0.01,0.01,0,0,1,0.35,0,0,0,0
+Government bond deterioration,0.01,0.02,0,0,1,0,0.15,0,0,0
+Corporate credit deterioration,0,0,0,0,1,0,0,0.025,0,0.025
+FX shock,0,0,0,0,1,0,0,0,0.15,0
+Liquidity buffer depletion,0,0,0,0,1,0,0.4,0,0,0
+Bank-specific stress,0.01,0.01,0.15,0.4,1,0.2,0.15,0.01,0.05,0.01
+Market-wide liquidity stress,0.015,0.025,0.1,0.5,1,0.2,0.2,0.015,0.1,0.015
+Combined adverse,0.025,0.035,0.25,0.75,2,0.35,0.3,0.03,0.15,0.035

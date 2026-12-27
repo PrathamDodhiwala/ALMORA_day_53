@@ -1,0 +1,9 @@
+# Verification report
+## Executed reference checks
+- Python reference.py executed, generated 61 position rows, 18 deterministic scenarios, 24 historical and 12 projected months, 20,000 stochastic paths, 736 validation cases.
+- Independent verify_reference.py executed: CSV parsing (all CSVs including provenance inputs), position uniqueness, cashflow (position_id,month) uniqueness, principal reconciliation, individual PV recomputation with scalar math.exp, scenario EVE aggregation, daily liquidity cash bridge, LCR/NSFR recomputation, simulation count/finite output, and blank application actual/status fields.
+- Max absolute independent position PV discrepancy 4.85e-10 INR m; max scenario PV aggregation discrepancy 7.01e-9 INR m. Balance residual zero.
+- Spreadsheet engine recalculation and saved-cache inspection: EVE 1957.294197676576, NII 395.9875280439155, LCR 7.956957609439626, NSFR 1.4391206781914894. Checks sheet residuals all <1e-6; principal and balance residual exactly zero. Exported XLSX scanned for cached formula errors; zero errors. Formula checker passed on all three files. Model has 39 sheets. Selected summary, PV, liquidity and audit ranges rendered; BRD rendered and both pages reviewed.
+- Application actual outputs and pass/fail intentionally blank; invalid input/error cases are acceptance specifications, not executed against an application. Native desktop Excel recalculation and full app integration are not tested. Not all worksheet layouts individually rendered. Source inputs are synthetic; no real-bank regulatory compliance claim.
+## Refresh
+Run reference.py and verify_reference.py; for workbook regeneration run build_tables.py then build_workbooks.mjs using the artifact-tool runtime (not a standard Python package). Workbook formulas recalculate base balances and rates within existing layout; structural changes and reference scenario/simulation refresh need regenerated files. Inspect full calculations before downstream use.

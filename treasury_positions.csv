@@ -1,0 +1,7 @@
+hedge_id,instrument,notional_inr_m,rate_gain_per_up_1bp_inr_m,fx_gain_per_unit_shift_inr_m,annual_cost_inr_m,source
+H01,IRS pay fixed,600,0.253286542969,0,1.2,illustrative overlay; SWAPEX/FOREXIA conventions
+H02,FRA pay fixed,200,0.01,0,0.15,illustrative overlay; SWAPEX/FOREXIA conventions
+H03,Short rate futures,150,0.00375,0,0.08,illustrative overlay; SWAPEX/FOREXIA conventions
+H04,Short bond futures,250,0.1125,0,0.2,illustrative overlay; SWAPEX/FOREXIA conventions
+H05,Currency swap pay USD,150,0,-150,0.4,illustrative overlay; SWAPEX/FOREXIA conventions
+H06,FX forward sell USD,100,0,-100,0.15,illustrative overlay; SWAPEX/FOREXIA conventions
